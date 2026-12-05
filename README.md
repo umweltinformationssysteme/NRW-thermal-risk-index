@@ -7,26 +7,26 @@ Data source: [DWD OpenData – Health Forecasts](https://opendata.dwd.de/climate
 
 <!-- THERMAL_TABLE_START -->
 
-[![NRW Thermal Risk Map](https://github.com/umweltinformationssysteme/NRW-thermal-risk-index/raw/main/output/thermal-risk-map-nrw-today.jpg?1796406265)](https://github.com/umweltinformationssysteme/NRW-thermal-risk-index/blob/main/output/thermal-risk-map-nrw-today.jpg)
+[![NRW Thermal Risk Map](https://github.com/umweltinformationssysteme/NRW-thermal-risk-index/raw/main/output/thermal-risk-map-nrw-today.jpg?1796492768)](https://github.com/umweltinformationssysteme/NRW-thermal-risk-index/blob/main/output/thermal-risk-map-nrw-today.jpg)
 
 ---
 
-## Top 10 — Highest Perceived Temperatures Today (2026-12-04)
+## Top 10 — Highest Perceived Temperatures Today (2026-12-05)
 
-*Forecast base: 2026-12-04 03:13 UTC · Generated: 2026-12-04T03:13:24Z*
+*Forecast base: 2026-12-05 03:16 UTC · Generated: 2026-12-05T03:16:54Z*
 
-|   | Municipality | Today (2026-12-04) | Tomorrow (2026-12-05) | Day after (2026-12-06) | Health risk |
+|   | Municipality | Today (2026-12-05) | Tomorrow (2026-12-06) | Day after (2026-12-07) | Health risk |
 |:---:|:---|:---|:---|:---|:---|
-| ![](https://placehold.co/14x14/88FF02/88FF02.png) | **Erkrath** | ![](https://placehold.co/14x14/88FF02/88FF02.png) **13.6 °C** · Comfortable | ![](https://placehold.co/14x14/01FE03/01FE03.png) **5.7 °C** · Comfortable | ![](https://placehold.co/14x14/CAEFFF/CAEFFF.png) **-0.2 °C** · Slightly cool | None |
-| ![](https://placehold.co/14x14/88FF02/88FF02.png) | **Hilden** | ![](https://placehold.co/14x14/88FF02/88FF02.png) **13.6 °C** · Comfortable | ![](https://placehold.co/14x14/01FE03/01FE03.png) **5.7 °C** · Comfortable | ![](https://placehold.co/14x14/CAEFFF/CAEFFF.png) **-0.2 °C** · Slightly cool | None |
-| ![](https://placehold.co/14x14/88FF02/88FF02.png) | **Aachen** | ![](https://placehold.co/14x14/88FF02/88FF02.png) **13.4 °C** · Comfortable | ![](https://placehold.co/14x14/01FE03/01FE03.png) **5.6 °C** · Comfortable | ![](https://placehold.co/14x14/CAEFFF/CAEFFF.png) **-2.3 °C** · Slightly cool | None |
-| ![](https://placehold.co/14x14/88FF02/88FF02.png) | **Iserlohn** | ![](https://placehold.co/14x14/88FF02/88FF02.png) **13.4 °C** · Comfortable | ![](https://placehold.co/14x14/01FE03/01FE03.png) **7.4 °C** · Comfortable | ![](https://placehold.co/14x14/CAEFFF/CAEFFF.png) **-0.5 °C** · Slightly cool | None |
-| ![](https://placehold.co/14x14/88FF02/88FF02.png) | **Nachrodt-Wiblingwerde** | ![](https://placehold.co/14x14/88FF02/88FF02.png) **13.2 °C** · Comfortable | ![](https://placehold.co/14x14/01FE03/01FE03.png) **5.5 °C** · Comfortable | ![](https://placehold.co/14x14/8DFF8D/8DFF8D.png) **0.2 °C** · Comfortable | None |
-| ![](https://placehold.co/14x14/88FF02/88FF02.png) | **Anröchte** | ![](https://placehold.co/14x14/88FF02/88FF02.png) **12.9 °C** · Comfortable | ![](https://placehold.co/14x14/88FF02/88FF02.png) **12.1 °C** · Comfortable | ![](https://placehold.co/14x14/8DFF8D/8DFF8D.png) **2.9 °C** · Comfortable | None |
-| ![](https://placehold.co/14x14/88FF02/88FF02.png) | **Rüthen** | ![](https://placehold.co/14x14/88FF02/88FF02.png) **12.8 °C** · Comfortable | ![](https://placehold.co/14x14/00E700/00E700.png) **9.0 °C** · Comfortable | ![](https://placehold.co/14x14/8DFF8D/8DFF8D.png) **0.8 °C** · Comfortable | None |
-| ![](https://placehold.co/14x14/88FF02/88FF02.png) | **Menden (Sauerland)** | ![](https://placehold.co/14x14/88FF02/88FF02.png) **12.3 °C** · Comfortable | ![](https://placehold.co/14x14/00E700/00E700.png) **11.3 °C** · Comfortable | ![](https://placehold.co/14x14/CAEFFF/CAEFFF.png) **-0.2 °C** · Slightly cool | None |
-| ![](https://placehold.co/14x14/88FF02/88FF02.png) | **Haan** | ![](https://placehold.co/14x14/88FF02/88FF02.png) **12.0 °C** · Comfortable | ![](https://placehold.co/14x14/01FE03/01FE03.png) **5.6 °C** · Comfortable | ![](https://placehold.co/14x14/CAEFFF/CAEFFF.png) **-0.2 °C** · Slightly cool | None |
-| ![](https://placehold.co/14x14/88FF02/88FF02.png) | **Altena** | ![](https://placehold.co/14x14/88FF02/88FF02.png) **12.0 °C** · Comfortable | ![](https://placehold.co/14x14/01FE03/01FE03.png) **4.7 °C** · Comfortable | ![](https://placehold.co/14x14/CAEFFF/CAEFFF.png) **-0.7 °C** · Slightly cool | None |
+| ![](https://placehold.co/14x14/C8FF2F/C8FF2F.png) | **Olsberg** | ![](https://placehold.co/14x14/C8FF2F/C8FF2F.png) **16.1 °C** · Comfortable | ![](https://placehold.co/14x14/00E700/00E700.png) **8.5 °C** · Comfortable | ![](https://placehold.co/14x14/8DFF8D/8DFF8D.png) **0.0 °C** · Comfortable | None |
+| ![](https://placehold.co/14x14/88FF02/88FF02.png) | **Bestwig** | ![](https://placehold.co/14x14/88FF02/88FF02.png) **14.7 °C** · Comfortable | ![](https://placehold.co/14x14/01FE03/01FE03.png) **8.0 °C** · Comfortable | ![](https://placehold.co/14x14/8DFF8D/8DFF8D.png) **0.1 °C** · Comfortable | None |
+| ![](https://placehold.co/14x14/00E700/00E700.png) | **Meschede** | ![](https://placehold.co/14x14/00E700/00E700.png) **12.0 °C** · Comfortable | ![](https://placehold.co/14x14/01FE03/01FE03.png) **4.5 °C** · Comfortable | ![](https://placehold.co/14x14/8DFF8D/8DFF8D.png) **0.3 °C** · Comfortable | None |
+| ![](https://placehold.co/14x14/00E700/00E700.png) | **Brilon** | ![](https://placehold.co/14x14/00E700/00E700.png) **11.9 °C** · Comfortable | ![](https://placehold.co/14x14/01FE03/01FE03.png) **7.0 °C** · Comfortable | ![](https://placehold.co/14x14/8DFF8D/8DFF8D.png) **0.2 °C** · Comfortable | None |
+| ![](https://placehold.co/14x14/00E700/00E700.png) | **Warstein** | ![](https://placehold.co/14x14/00E700/00E700.png) **10.8 °C** · Comfortable | ![](https://placehold.co/14x14/01FE03/01FE03.png) **5.1 °C** · Comfortable | ![](https://placehold.co/14x14/8DFF8D/8DFF8D.png) **0.8 °C** · Comfortable | None |
+| ![](https://placehold.co/14x14/00E700/00E700.png) | **Rüthen** | ![](https://placehold.co/14x14/00E700/00E700.png) **9.7 °C** · Comfortable | ![](https://placehold.co/14x14/01FE03/01FE03.png) **4.8 °C** · Comfortable | ![](https://placehold.co/14x14/8DFF8D/8DFF8D.png) **1.3 °C** · Comfortable | None |
+| ![](https://placehold.co/14x14/00E700/00E700.png) | **Wickede (Ruhr)** | ![](https://placehold.co/14x14/00E700/00E700.png) **9.7 °C** · Comfortable | ![](https://placehold.co/14x14/01FE03/01FE03.png) **4.4 °C** · Comfortable | ![](https://placehold.co/14x14/01FE03/01FE03.png) **4.6 °C** · Comfortable | None |
+| ![](https://placehold.co/14x14/00E700/00E700.png) | **Gelsenkirchen** | ![](https://placehold.co/14x14/00E700/00E700.png) **9.4 °C** · Comfortable | ![](https://placehold.co/14x14/8DFF8D/8DFF8D.png) **2.7 °C** · Comfortable | ![](https://placehold.co/14x14/01FE03/01FE03.png) **4.4 °C** · Comfortable | None |
+| ![](https://placehold.co/14x14/00E700/00E700.png) | **Bochum** | ![](https://placehold.co/14x14/00E700/00E700.png) **9.3 °C** · Comfortable | ![](https://placehold.co/14x14/8DFF8D/8DFF8D.png) **2.2 °C** · Comfortable | ![](https://placehold.co/14x14/01FE03/01FE03.png) **4.4 °C** · Comfortable | None |
+| ![](https://placehold.co/14x14/00E700/00E700.png) | **Eslohe (Sauerland)** | ![](https://placehold.co/14x14/00E700/00E700.png) **9.3 °C** · Comfortable | ![](https://placehold.co/14x14/8DFF8D/8DFF8D.png) **1.0 °C** · Comfortable | ![](https://placehold.co/14x14/8DFF8D/8DFF8D.png) **3.0 °C** · Comfortable | None |
 
 ### Colour scale
 
